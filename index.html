@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Prévia do site do evento</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e1f57">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Prévia do site do evento">
+<meta property="og:description" content="Compre um ingresso de teste, veja o painel e valide o QR Code na portaria. Dados de exemplo, nada é cobrado.">
+<meta property="og:url" content="https://audisiofilho.github.io/site-evento-previa/">
+<meta property="og:image" content="https://audisiofilho.github.io/site-evento-previa/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3fa8'/%3E%3Cpath d='M12 4c9 8 11 14 11 18l-11 1z' fill='%23fff'/%3E%3Cpath d='M5 25h22l-3 4H8z' fill='%23ffd23f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Azul do mar domina, coral do céu apoia, amarelo do sol marca o que se toca. */
+:root{--mar:#1b3fa8;--fundo:#11296f;--ceu:#ff7461;--sol:#ffd23f;--areia:#eef2fc;--ink:#0e1f57;--soft:#4a5a8c;--line:#ccd6f0;--ok:#0b7a4b;--no:#c0202f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4.4vw,42px)}h3{margin:0;font-size:18px;line-height:1.3}p{margin:0}
+.band{padding:clamp(36px,5vw,68px) max(5vw,16px)}.in{max-width:1160px;margin:0 auto}
+button,.btn{font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;min-height:46px;padding:10px 20px;border:0;border-radius:8px;background:var(--mar);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button:hover,.btn:hover{background:var(--fundo)}.sol{background:var(--sol);color:var(--ink)}.sol:hover{background:#ffdf73}
+.leve{background:#fff;color:var(--mar);box-shadow:inset 0 0 0 1.5px var(--mar)}.leve:hover{background:var(--areia)}
+button:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--ceu);outline-offset:2px}
+input,select{font-family:inherit;font-size:16px;width:100%;min-height:46px;padding:8px 12px;border:1.5px solid #8796c4;border-radius:8px;background:#fff;color:var(--ink)}
+label{display:grid;gap:5px;font-weight:600;font-size:15px}.erro{color:var(--no);font-weight:500;font-size:14px}
+[hidden]{display:none!important}.soft{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#demo{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff;padding:8px max(5vw,16px);display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;font-size:14px}
+#demo nav{display:flex;gap:4px;margin-left:auto}#demo a{color:#fff;text-decoration:none;padding:9px 13px;border-radius:7px;font-weight:600}
+#demo a[aria-current]{background:var(--sol);color:var(--ink)}#demo button{min-height:0;background:none;padding:9px 6px;font-size:14px;font-weight:500;text-decoration:underline}
+@media(max-width:640px){#demo nav{margin:0 -8px;width:calc(100% + 16px)}#demo a{padding:9px 10px}}
+</style>
+<div id="demo"><span>Prévia: evento, nomes e vendas são de exemplo. Nada é cobrado.</span>
+<nav aria-label="Partes da prévia"><a href="#evento">Site</a><a href="#painel">Painel</a><a href="#portaria">Portaria</a><button id="zerar">Recomeçar</button></nav></div>
+
+<main>
+<section id="v-evento" class="view">
+<style>
+.hero{position:relative;background:var(--ceu);overflow:hidden;min-height:min(680px,86vh);display:flex}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;width:100%;padding:clamp(30px,5vw,60px) max(5vw,16px);max-width:none}
+.hero h1{font-size:clamp(46px,9.4vw,124px);line-height:.92;color:var(--ink);max-width:7em}
+.hero p{font-weight:600;font-size:clamp(17px,2vw,21px);margin-top:16px;line-height:1.4}
+.hero .btn{margin-top:20px;min-height:54px;font-size:18px;padding:12px 28px}
+@media(max-width:640px){.hero{min-height:640px}.hero svg{inset:auto;bottom:0;left:calc(50% - 587px);width:800px;height:454px}}
+</style>
+<div class="hero">
+<svg viewBox="0 0 1200 680" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Jangadas de vela branca no mar, com o sol se pondo atrás">
+<circle cx="850" cy="400" r="250" fill="#ff8d6b"/><circle cx="850" cy="400" r="185" fill="#ffd23f"/>
+<path d="M0 440H1200V680H0z" fill="#1b3fa8"/>
+<path d="M690 452h320M720 470h260M760 490h180M800 512h100" stroke="#ffd23f" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+<g transform="translate(560 334) scale(.34)"><use href="#jg"/></g>
+<g transform="translate(1040 322) scale(.4)"><use href="#jg"/></g>
+<path d="M0 520q75-22 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0V680H0z" fill="#16348d"/>
+<g transform="translate(735 170)"><use href="#jg"/></g>
+<path d="M0 596q75-24 150 0t150 0 150 0 150 0 150 0 150 0 150 0 150 0V680H0z" fill="#11296f"/>
+<defs><g id="jg"><path d="M96 8C190 110 236 220 244 330L96 344z" fill="#fff"/><path d="M96 8C140 120 160 230 160 338L96 344z" fill="#dfe7fb"/><path d="M96 200Q170 190 217 214L232 262Q166 236 96 248z" fill="#ff7461"/><path d="M92 0h8v372h-8z" fill="#5a2a1a"/><path d="M96 344l150-14" stroke="#5a2a1a" stroke-width="7"/><path d="M-20 372H292l-26 34H10z" fill="#7a3b22"/><path d="M-20 372H292l-7 10H-13z" fill="#a35633"/><path d="M34 344h44v28H34z" fill="#5a2a1a"/></g></defs>
+</svg>
+<div class="in"><h1>Noite da Jangada</h1><p>Sábado, 17 de abril de 2027, das 17h às 2h<br>Arena da Praia, Fortaleza</p><a class="btn sol" href="#ingressos">Comprar ingresso</a></div>
+</div>
+
+<style>
+.prog{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px)}.prog p{max-width:44ch;margin-top:14px;font-size:17px}
+.prog ol{list-style:none;margin:0;padding:0}.prog li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px;padding:15px 0;border-top:1.5px solid var(--line)}.prog li:last-child{border-bottom:1.5px solid var(--line)}
+.prog time{font-weight:700;font-size:20px;color:var(--mar);font-variant-numeric:tabular-nums}.prog h3{font-size:20px}
+@media(max-width:760px){.prog{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band"><div class="in prog"><div><h2>Do pôr do sol ao último forró</h2><p>Quatro atrações em um palco só, de frente para o mar. O portão abre às 17h, e a comida de praia fica por conta das barracas.</p></div>
+<ol><li><time>17h</time><div><h3>Abertura do portão</h3><span class="soft">Barracas e som ambiente</span></div></li><li><time>18h</time><div><h3>Trio Pé de Duna</h3><span class="soft">Forró pé de serra</span></div></li><li><time>20h</time><div><h3>Lia Carnaúba</h3><span class="soft">Voz e guitarra baiana</span></div></li><li><time>22h</time><div><h3>Banda Maré Cheia</h3><span class="soft">Show principal</span></div></li><li><time>0h30</time><div><h3>DJ Seu Vento</h3><span class="soft">Até as 2h</span></div></li></ol></div></div>
+
+<style>
+#ingressos{background:var(--mar);color:#fff}.lotes{display:grid;gap:12px;margin-top:26px}
+.lote{background:#fff;color:var(--ink);border-radius:10px;display:grid;grid-template-columns:minmax(0,1fr) auto 150px;gap:8px 28px;align-items:center;padding:18px 22px}
+.lote .pr{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}.qt{display:flex;align-items:center;justify-content:space-between;gap:6px}.qt button{width:46px;padding:0;font-size:22px}.qt b{font-size:20px;min-width:1.6em;text-align:center}
+.soma{display:flex;flex-wrap:wrap;gap:14px 24px;justify-content:space-between;align-items:center;margin-top:22px}.soma p{font-size:20px;font-weight:600}
+@media(max-width:620px){.lote{grid-template-columns:minmax(0,1fr) auto;padding:16px}.lote .qt{grid-column:1/-1}.soma .btn,.soma button{width:100%}}
+</style>
+<div class="band" id="ingressos"><div class="in"><h2>Ingressos</h2><div class="lotes" id="lotes"></div>
+<div class="soma"><p id="soma" aria-live="polite"></p><button class="sol" id="ir-compra">Continuar para os dados</button></div></div></div>
+
+<style>
+.info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}.info dl{margin:18px 0 0;display:grid;gap:14px}.info dt{font-weight:700}.info dd{margin:0}
+details{border-top:1.5px solid var(--line)}details:last-of-type{border-bottom:1.5px solid var(--line)}summary{padding:14px 0;font-weight:600;font-size:17px;cursor:pointer}details p{padding:0 0 16px;max-width:58ch}
+footer{background:var(--ceu);padding:26px max(5vw,16px);font-weight:500}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+@media(max-width:760px){.info{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band"><div class="in info"><div><h2>Como chegar</h2><dl><div><dt>Endereço</dt><dd>Avenida da Praia, 1000, Fortaleza, CE</dd></div><div><dt>Classificação</dt><dd>18 anos. De 16 a 17, com responsável.</dd></div><div><dt>Na entrada</dt><dd>Ingresso no celular ou impresso e documento com foto.</dd></div></dl></div>
+<div><h2>Dúvidas</h2><div style="margin-top:18px"><details open><summary>Como recebo o ingresso?</summary><p>Assim que o Pix é confirmado, o ingresso aparece na tela e segue para o seu e-mail.</p></details><details><summary>Quem paga meia-entrada?</summary><p>Estudantes, pessoas idosas, pessoas com deficiência e jovens de baixa renda, com o documento que comprova o direito. Ele é conferido na entrada.</p></details><details><summary>Posso desistir da compra?</summary><p>Sim, em até 7 dias depois da compra. O valor volta para a mesma conta que fez o Pix.</p></details><details><summary>E se o evento mudar de data?</summary><p>O aviso vai para o e-mail da compra, com a opção de manter o ingresso ou pedir o dinheiro de volta.</p></details></div></div></div></div>
+<footer><div class="in"><span>Noite da Jangada, 17 de abril de 2027</span><span>Site desenvolvido pela FoxTI</span></div></footer>
+</section>
+
+<style>
+.duas{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(24px,4vw,56px);align-items:start;margin-top:24px}
+.form{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}.form .t{grid-column:1/-1}.form h3{margin-top:10px}
+.resumo{background:var(--areia);border-radius:10px;padding:22px}.resumo li{display:flex;justify-content:space-between;gap:12px;padding:6px 0}.resumo ul{list-style:none;margin:8px 0;padding:0}.resumo .tot{border-top:1.5px solid var(--line);padding-top:12px;font-weight:700;font-size:20px;display:flex;justify-content:space-between}
+.ck{display:flex;gap:10px;align-items:flex-start;font-weight:500}.ck input{width:22px;min-height:22px;flex:none;margin:1px 0}
+@media(max-width:820px){.duas{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="v-compra" class="view band" hidden><div class="in"><h2>Seus dados</h2><p class="soft" style="margin-top:8px">Use dados inventados. O que você digita fica só neste navegador.</p><div class="duas"><form id="f-compra" class="form" novalidate></form><aside class="resumo" id="res-compra"></aside></div></div></section>
+
+<style>
+.pix{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:26px;align-items:start}.qr{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:14px}.qr svg{display:block;width:100%;height:auto}
+.pix ol{margin:0 0 20px;padding-left:1.2em;display:grid;gap:6px}.pix code{display:block;background:var(--areia);padding:12px 14px;border-radius:8px;overflow-wrap:anywhere;font-size:14px;margin:0 0 12px}.lin{display:flex;flex-wrap:wrap;gap:12px}
+.relogio{font-size:34px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+@media(max-width:700px){.pix{grid-template-columns:minmax(0,1fr)}.qr{max-width:280px}}
+</style>
+<section id="v-pix" class="view band" hidden><div class="in" id="pix"></div></section>
+
+<style>
+.tk{display:grid;grid-template-columns:minmax(0,1fr) 250px;max-width:820px;margin:20px 0;color:#fff;filter:drop-shadow(0 8px 0 rgba(14,31,87,.14))}
+.tk>div{padding:24px 28px;background:var(--mar)}.tk>div:first-child{border-radius:14px 0 0 14px;position:relative;overflow:hidden;-webkit-mask:radial-gradient(circle 12px at 100% 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 12px at 100% 100%,#0000 98%,#000) bottom/100% 51% no-repeat}
+.tk>div:last-child{background:var(--sol);color:var(--ink);border-radius:0 14px 14px 0;border-left:3px dashed var(--mar);text-align:center;display:grid;gap:8px;align-content:center;-webkit-mask:radial-gradient(circle 12px at 0 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 12px at 0 100%,#0000 98%,#000) bottom/100% 51% no-repeat}
+.tk .art{position:absolute;right:-14px;bottom:-30px;width:210px;opacity:.95}.tk h3{font:400 34px/1 Shrikhand,serif}.tk dl{margin:18px 0 0;display:grid;gap:10px;position:relative}.tk dt{font-size:14px;opacity:.85}.tk dd{margin:0;font-weight:700;font-size:18px}.tk .qr{border:0;padding:10px;border-radius:6px}
+@media(max-width:640px){.tk{grid-template-columns:minmax(0,1fr)}.tk>div:first-child,.tk>div:last-child{-webkit-mask:none;border-left:0}.tk>div:first-child{border-radius:14px 14px 0 0}.tk>div:last-child{border-radius:0 0 14px 14px;border-top:3px dashed var(--mar)}.tk .qr{max-width:230px;margin:auto}.tk .art{width:150px}}
+</style>
+<section id="v-ingresso" class="view band" hidden><div class="in" id="ingresso"></div></section>
+
+<style>
+#v-painel{padding-top:28px}.topo{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:end}.abas{display:flex;gap:4px;overflow-x:auto;margin:22px 0 26px;border-bottom:1.5px solid var(--line)}.abas button{flex:none;background:none;color:var(--soft);border-radius:0;border-bottom:4px solid transparent;padding:10px 14px}.abas button[aria-selected=true]{color:var(--ink);border-color:var(--ceu)}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--mar);color:#fff;border-radius:12px;padding:22px 8px}.kpi div{padding:4px 18px;border-left:1.5px solid #5f7bd0}.kpi div:first-child{border:0}.kpi b{display:block;font-size:clamp(24px,3.2vw,36px);line-height:1.15;font-variant-numeric:tabular-nums}
+.dois{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(24px,4vw,48px);margin-top:32px}.dias{display:flex;gap:5px;align-items:end;height:190px;margin-top:16px;padding-right:8px}.dias div{flex:1;display:grid;align-content:end;height:100%;text-align:center;font-size:13px;gap:4px}.dias i{display:block;background:var(--mar);border-radius:3px 3px 0 0;min-height:2px}.dias .u i{background:var(--ceu)}
+.bar{margin-top:16px}.bar span{display:flex;justify-content:space-between;gap:8px}.bar i{display:block;height:14px;background:var(--areia);border-radius:4px;overflow:hidden;margin-top:5px}.bar i i{margin:0;background:var(--mar);border-radius:0;height:100%}
+table{width:100%;border-collapse:collapse;margin-top:16px}th{text-align:left;font-size:14px;color:var(--soft);font-weight:600}th,td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:middle}td small{display:block;color:var(--soft);font-size:14px;overflow-wrap:anywhere}td .lin{gap:6px}td button{min-height:40px;padding:6px 12px;font-size:15px}
+.st{font-weight:700;white-space:nowrap}.st.used{color:var(--ok)}.st.canceled{color:var(--no)}.filtro{display:grid;grid-template-columns:minmax(0,1fr) 200px auto;gap:12px}
+.ed input{max-width:120px}
+@media(max-width:760px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}.kpi div:nth-child(3){border:0}.dois,.filtro{grid-template-columns:minmax(0,1fr)}.dias span{font-size:13px}.dias div:nth-child(odd) span{visibility:hidden}
+.stack thead{display:none}.stack tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td[data-l]{display:grid;grid-template-columns:7em minmax(0,1fr);align-items:center}.stack td[data-l]::before{content:attr(data-l);color:var(--soft);font-size:14px}}
+</style>
+<section id="v-painel" class="view band" hidden><div class="in"><div class="topo"><div><h2>Painel do evento</h2><p class="soft" style="margin-top:6px">No site pronto, esta parte pede e-mail, senha e um segundo código.</p></div><button id="b-cort">Emitir cortesia</button></div><div class="abas" role="tablist" id="abas"></div><div id="painel"></div></div></section>
+
+<style>
+#v-portaria{background:var(--fundo);color:#fff;min-height:calc(100vh - 56px)}.port{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.cel{background:#fff;color:var(--ink);border-radius:26px;padding:16px;box-shadow:0 0 0 8px #0a1a4c}.mira{position:relative;border-radius:14px;min-height:300px;display:grid;place-items:center;text-align:center;padding:24px;background:#0a1a4c;color:#fff}.mira .quad{width:190px;aspect-ratio:1;background:linear-gradient(var(--sol),var(--sol)) 0 0/46px 6px,linear-gradient(var(--sol),var(--sol)) 0 0/6px 46px,linear-gradient(var(--sol),var(--sol)) 100% 0/46px 6px,linear-gradient(var(--sol),var(--sol)) 100% 0/6px 46px,linear-gradient(var(--sol),var(--sol)) 0 100%/46px 6px,linear-gradient(var(--sol),var(--sol)) 0 100%/6px 46px,linear-gradient(var(--sol),var(--sol)) 100% 100%/46px 6px,linear-gradient(var(--sol),var(--sol)) 100% 100%/6px 46px;background-repeat:no-repeat;display:grid;place-items:center;padding:20px}
+.mira.ok{background:var(--ok)}.mira.no{background:var(--no)}.mira.av{background:var(--sol);color:var(--ink)}.mira strong{display:block;font-size:32px;line-height:1.1;margin-bottom:10px}.mira p{font-size:18px;font-weight:500}.mira .doc{margin-top:12px;background:var(--sol);color:var(--ink);border-radius:8px;padding:8px 12px;font-weight:700}
+.cel .cont{display:flex;justify-content:space-between;padding:12px 4px 4px;font-weight:600}.cel .btn,.cel button{width:100%;margin-top:10px}.arq{position:absolute;opacity:0;width:1px;height:1px}.arq:focus-visible+label{outline:3px solid var(--ceu)}
+.ex{display:grid;gap:10px;margin-top:18px;max-width:560px}.ex button{justify-content:space-between;text-align:left;background:var(--mar);min-height:56px}.ex button:hover{background:#2a52c6}.ex small{font-weight:500;font-size:14px;opacity:.9}.port h3{margin-top:30px}.port input[type=search]{max-width:560px;margin-top:10px}.ach{max-width:560px}.ach div{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #3a55a8}
+@media(max-width:800px){.port{grid-template-columns:minmax(0,1fr)}}
+dialog{border:0;border-radius:14px;padding:26px;width:min(560px,calc(100vw - 32px));color:var(--ink);max-height:86vh;overflow:auto}dialog::backdrop{background:rgba(14,31,87,.65)}dialog .lin{margin-top:20px}dialog form{display:grid;gap:14px;margin-top:16px}
+.mail{border:1.5px solid var(--line);border-radius:10px;overflow:hidden;margin-top:14px}.mail header{padding:12px 16px;border-bottom:1.5px solid var(--line);font-size:15px}.mail .cp{background:var(--ceu);padding:20px 16px;font:400 28px/1 Shrikhand,serif}.mail .tx{padding:16px;display:grid;gap:12px}.mail .qr{max-width:190px}
+#aviso{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:13px 20px;border-radius:8px;font-weight:600;z-index:40;width:max-content;max-width:calc(100vw - 32px);box-shadow:0 0 0 2px #fff}
+</style>
+<section id="v-portaria" class="view band" hidden><div class="in port"><div class="cel"><div id="visor"></div><div class="cont"><span>Entradas</span><span id="cont"></span></div><input class="arq" type="file" id="foto" accept="image/*" capture="environment"><label class="btn" for="foto">Ler QR Code por foto</label><button class="leve" id="limpar">Próxima pessoa</button></div>
+<div><h2>Leitor da portaria</h2><p style="margin-top:12px;max-width:56ch">No site pronto, a câmera fica aberta e lê sozinha. Aqui, tire uma foto do QR Code de um ingresso desta prévia ou teste um dos casos abaixo.</p><div class="ex" id="ex"></div><h3>Chegou sem o ingresso?</h3><input type="search" id="busca-port" placeholder="Nome ou código do ingresso" aria-label="Buscar participante"><div class="ach" id="ach"></div></div></div></section>
+</main>
+<dialog id="dlg"></dialog><div id="aviso" role="status" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+<script>
+{
+/* ---------- Base ---------- */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reais=c=>(c/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const hora=t=>new Date(t).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+const diaMes=t=>new Date(t).toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'});
+const plural=(n,um,varios)=>`${n} ${n===1?um:varios}`;
+const RESERVA=30*60*1000, CHAVE='previa-evento-v1';
+const STATUS={valid:'Válido',used:'Entrou',canceled:'Cancelado'};
+
+/* Assinatura só de demonstração. No site pronto é HMAC-SHA256, feito no servidor. */
+const assina=id=>{let h=2166136261;for(const c of 'demo'+id)h=Math.imul(h^c.charCodeAt(0),16777619);return (h>>>0).toString(36).toUpperCase()};
+const carga=t=>`NJ1.${t.id}.${assina(t.id)}`;
+const qr=txt=>{if(!window.qrcode)return '<p>O QR Code precisa de internet para aparecer.</p>';const q=qrcode(0,'M');q.addData(txt);q.make();return q.createSvgTag({cellSize:4,margin:8,scalable:true})};
+
+/* ---------- Dados de exemplo ---------- */
+function semente(){
+  let r=7;const rnd=()=>(r=(r*16807)%2147483647)/2147483647, um=a=>a[Math.floor(rnd()*a.length)];
+  const N=['Ana','Bruno','Carla','Davi','Elisa','Felipe','Gabi','Heitor','Iara','João','Karine','Lucas','Marina','Nando','Olívia','Paulo','Rafaela','Samuel','Tainá','Vitor'],S=['Alencar','Barros','Cardoso','Duarte','Farias','Gomes','Lima','Moreira','Nogueira','Pinheiro','Queiroz','Rocha','Sales','Teixeira','Viana'];
+  const e={tipos:[{id:'pista',nome:'Pista, 1º lote',desc:'Acesso ao evento a noite toda',preco:6000,total:300,on:true},{id:'meia',nome:'Meia-entrada',desc:'Documento conferido na entrada',preco:3000,total:200,on:true},{id:'mar',nome:'Área do Mar',desc:'Frente do palco, com bar próprio',preco:12000,total:80,on:true}],pedidos:[],ing:[],log:[],qtd:{pista:1,meia:0,mar:0},ped:null,form:{}};
+  const agora=Date.now();let n=1000;
+  for(let d=13;d>=0;d--){const q=[4,3,5,4,7,9,8,5,4,6,6,8,11,7][13-d];
+    for(let i=0;i<q;i++){const nome=um(N)+' '+um(S),k=1+Math.floor(rnd()*2.4),tp=rnd()<.52?'pista':rnd()<.6?'meia':'mar',t=agora-d*864e5-Math.floor(rnd()*(d?6:2)*36e5)-6e4,id='P'+n++;
+      const p={id,nome,email:nome.toLowerCase().normalize('NFD').replace(/[^a-z ]/g,'').replace(' ','.')+'@exemplo.com',total:0,st:'paid',t};
+      for(let j=0;j<k;j++){const x=e.tipos.find(a=>a.id===tp);p.total+=x.preco;e.ing.push({id:(n*37+j*7919+46656).toString(36).toUpperCase().slice(-4)+j+n%10,ped:id,nome:j?um(N)+' '+um(S):nome,tipo:tp,preco:x.preco,st:'valid',t})}
+      e.pedidos.push(p)}}
+  e.ing[3].st='used';e.ing[3].em=agora-9e5;e.ing[8].st='canceled';
+  e.log=[{t:agora-9e5,q:'Portaria',o:`Teste de entrada do ingresso ${e.ing[3].id}`},{t:agora-864e5,q:'Admin',o:`Cancelou o ingresso ${e.ing[8].id}`},{t:agora-13*864e5,q:'Admin',o:'Abriu as vendas do 1º lote'}];
+  return e}
+let E,aba='resumo',visor=null,filtro={q:'',st:''},relogio;
+try{E=JSON.parse(localStorage.getItem(CHAVE))}catch{}
+if(!E?.tipos)E=semente();
+const salva=()=>{try{localStorage.setItem(CHAVE,JSON.stringify(E))}catch{}};
+const tipo=id=>E.tipos.find(t=>t.id===id), pedido=id=>E.pedidos.find(p=>p.id===id);
+const anota=(q,o)=>E.log.unshift({t:Date.now(),q,o});
+const reservado=id=>E.pedidos.filter(p=>p.st==='pending').reduce((s,p)=>s+(p.itens[id]||0),0);
+const livres=t=>t.total-E.ing.filter(i=>i.tipo===t.id&&i.st!=='canceled').length-reservado(t.id);
+const itens=q=>E.tipos.filter(t=>q[t.id]>0).map(t=>({...t,n:q[t.id]}));
+const total=q=>itens(q).reduce((s,t)=>s+t.n*t.preco,0), quantos=q=>itens(q).reduce((s,t)=>s+t.n,0);
+let tAviso;const avisa=m=>{const a=$('#aviso');a.textContent=m;a.hidden=false;clearTimeout(tAviso);tAviso=setTimeout(()=>a.hidden=true,3200)};
+const dlg=$('#dlg');const abre=h=>{dlg.innerHTML=h;dlg.showModal()};
+dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('[data-fecha]'))dlg.close()});
+
+/* ---------- Site ---------- */
+function vLotes(){
+  $('#lotes').innerHTML=E.tipos.map(t=>{const l=livres(t),off=!t.on||l<1;return `<div class="lote"><div><h3>${esc(t.nome)}</h3><span class="soft">${off?(t.on?'Esgotado':'Vendas pausadas'):esc(t.desc)}</span></div><span class="pr">${reais(t.preco)}</span><div class="qt"><button data-m="${t.id}" aria-label="Tirar um: ${esc(t.nome)}" ${off||!E.qtd[t.id]?'disabled':''}>−</button><b>${off?0:E.qtd[t.id]}</b><button data-p="${t.id}" aria-label="Pôr mais um: ${esc(t.nome)}" ${off||quantos(E.qtd)>=6||E.qtd[t.id]>=l?'disabled':''}>+</button></div></div>`}).join('');
+  const n=quantos(E.qtd);$('#soma').textContent=n?`${plural(n,'ingresso','ingressos')}, ${reais(total(E.qtd))}`:'Escolha até 6 ingressos por compra';$('#ir-compra').disabled=!n}
+$('#lotes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const m=b.dataset.m,p=b.dataset.p;E.qtd[m||p]+=m?-1:1;salva();vLotes();$(`[data-${m?'m':'p'}="${m||p}"]`)?.focus()});
+$('#ir-compra').onclick=()=>location.hash='compra';
+
+/* ---------- Compra ---------- */
+const CAMPOS=[['nome','Nome completo','name','text'],['cpf','CPF','off','text'],['email','E-mail para receber o ingresso','email','email'],['fone','Celular com DDD','tel','tel']];
+const cpfOk=v=>{const d=v.replace(/\D/g,'');if(d.length!==11||/^(\d)\1+$/.test(d))return false;return [9,10].every(n=>{let s=0;for(let i=0;i<n;i++)s+=d[i]*(n+1-i);return (s*10%11)%10===+d[n]})};
+function vagas(){return itens(E.qtd).flatMap(t=>Array.from({length:t.n},()=>t))}
+function vCompra(){
+  if(!quantos(E.qtd)){location.hash='ingressos';return}
+  const v=E.form;
+  $('#f-compra').innerHTML=CAMPOS.map(([k,l,ac,ty])=>`<label>${l}<input id="c-${k}" type="${ty}" autocomplete="${ac}" ${k==='cpf'||k==='fone'?'inputmode="numeric"':''} value="${esc(v[k]||'')}"><span class="erro" id="e-${k}"></span></label>`).join('')+`<h3 class="t">Quem vai entrar</h3>`+vagas().map((t,i)=>`<label class="t">${esc(t.nome)}<input id="c-p${i}" value="${esc(v['p'+i]||'')}" placeholder="Nome do participante"><span class="erro" id="e-p${i}"></span></label>`).join('')+`<label class="ck t"><input type="checkbox" id="c-aceite" ${v.aceite?'checked':''}><span>Li as regras do evento e aceito o uso dos meus dados para emitir o ingresso.<span class="erro" id="e-aceite" style="display:block"></span></span></label><div class="lin t"><button>Gerar Pix</button><button type="button" class="leve" id="exemplo">Preencher com dados de exemplo</button></div>`;
+  $('#res-compra').innerHTML=`<h3>Sua compra</h3><ul>${itens(E.qtd).map(t=>`<li><span>${t.n} × ${esc(t.nome)}</span><span>${reais(t.n*t.preco)}</span></li>`).join('')}</ul><div class="tot"><span>Total</span><span>${reais(total(E.qtd))}</span></div><p class="soft" style="margin-top:12px">Sem taxa para quem compra. <a href="#ingressos">Mudar ingressos</a></p>`}
+$('#f-compra').addEventListener('input',e=>{const k=e.target.id.slice(2);if(k!=='cpf'){E.form[k]=e.target.type==='checkbox'?e.target.checked:e.target.value;salva()}else e.target.value=e.target.value.replace(/\D/g,'').slice(0,11).replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})\.(\d{3})(\d)/,'$1.$2.$3').replace(/(\d{3})(\d{1,2})$/,(m,a,b,o)=>o>=8?`${a}-${b}`:m)});
+$('#f-compra').addEventListener('click',e=>{if(e.target.id!=='exemplo')return;const n=['Marina Duarte','Caio Duarte','Bia Lima','Téo Rocha','Nina Sales','Rui Viana'];Object.assign(E.form,{nome:n[0],email:'marina@exemplo.com',fone:'85 90000-0000',aceite:true});vagas().forEach((_,i)=>E.form['p'+i]=n[i]);salva();vCompra();$('#c-cpf').value='111.444.777-35'});
+$('#f-compra').addEventListener('submit',e=>{e.preventDefault();const val=k=>$('#c-'+k).value.trim(),er={};
+  if(val('nome').split(/\s+/).length<2)er.nome='Escreva nome e sobrenome';if(!cpfOk(val('cpf')))er.cpf='Confira os 11 números do CPF';if(!/^\S+@\S+\.\S+$/.test(val('email')))er.email='Escreva um e-mail completo';if(val('fone').replace(/\D/g,'').length<10)er.fone='Escreva o número com DDD';
+  vagas().forEach((_,i)=>{if(!val('p'+i))er['p'+i]='Escreva o nome de quem vai usar este ingresso'});if(!$('#c-aceite').checked)er.aceite='Marque para continuar';
+  $$('#f-compra .erro').forEach(s=>s.textContent=er[s.id.slice(2)]||'');const k=Object.keys(er)[0];if(k){$('#c-'+k).focus();return}
+  if(itens(E.qtd).some(t=>!t.on||livres(t)<t.n)){avisa('Um dos ingressos esgotou. Escolha de novo.');location.hash='ingressos';return}
+  const p={id:'P'+(1000+E.pedidos.length+7),nome:val('nome'),email:val('email'),total:total(E.qtd),itens:{...E.qtd},nomes:vagas().map((t,i)=>[t.id,val('p'+i)]),st:'pending',t:Date.now()};
+  E.pedidos.push(p);E.ped=p.id;E.form={};salva();location.hash='pix'});
+
+/* ---------- Pix ---------- */
+function vPix(){
+  clearInterval(relogio);const p=pedido(E.ped),a=$('#pix');
+  if(!p||p.st==='expired'){a.innerHTML=`<h2>${p?'O Pix venceu':'Nenhum Pix em aberto'}</h2><p style="margin:12px 0 20px">${p?'A vaga voltou para a venda. Faça a compra de novo para gerar outro código.':'Escolha os ingressos para gerar um código.'}</p><a class="btn" href="#ingressos">Escolher ingressos</a>`;return}
+  if(p.st==='paid'){location.hash='ingresso';return}
+  const cod=`PREVIA-SEM-VALOR-${p.id}`;
+  a.innerHTML=`<h2>Pague <span style="white-space:nowrap">${reais(p.total).replace(/\s/," ")}</span> com Pix</h2><div class="pix"><div class="qr">${qr(cod)}</div><div><p>Sua vaga está guardada por</p><p class="relogio" id="rel"></p><ol style="margin-top:18px"><li>Abra o aplicativo do seu banco e escolha Pix.</li><li>Leia o QR Code ou cole o código.</li><li>Confira o nome do evento e confirme.</li></ol><code>${cod}</code><div class="lin"><button id="copia" class="leve">Copiar código</button><button id="paga" class="sol">Simular pagamento</button></div><p class="soft" style="margin-top:14px">Este código é de exemplo e nenhum banco o aceita.</p></div></div>`;
+  const tic=()=>{const f=p.t+RESERVA-Date.now();if(f<=0){p.st='expired';salva();vPix();return}$('#rel').textContent=`${String(Math.floor(f/6e4)).padStart(2,'0')}:${String(Math.floor(f/1e3)%60).padStart(2,'0')}`};
+  relogio=setInterval(tic,1000);tic();
+  $('#copia').onclick=()=>navigator.clipboard?.writeText(cod).then(()=>avisa('Código copiado'),()=>avisa('Selecione o código e copie'));
+  $('#paga').onclick=()=>{p.st='paid';p.t=Date.now();p.nomes.forEach(([t,n],i)=>E.ing.push({id:(Date.now()%1679616+1679616+i*977).toString(36).toUpperCase().slice(-4)+i+Math.floor(Math.random()*10),ped:p.id,nome:n,tipo:t,preco:tipo(t).preco,st:'valid',t:p.t}));anota('Sistema',`Pix confirmado: ${reais(p.total)} de ${p.nome}`);E.qtd={pista:0,meia:0,mar:0};salva();location.hash='ingresso'}}
+
+/* ---------- Ingresso ---------- */
+const bilhete=t=>`<article class="tk"><div><svg class="art" viewBox="-20 0 312 410" aria-hidden="true"><use href="#jg"/></svg><h3>Noite da Jangada</h3><dl><div><dt>Participante</dt><dd>${esc(t.nome)}</dd></div><div><dt>Ingresso</dt><dd>${esc(tipo(t.tipo)?.nome||'Cortesia')}</dd></div><div><dt>Quando e onde</dt><dd>17/04/2027, 17h<br>Arena da Praia, Fortaleza</dd></div></dl></div><div><div class="qr">${qr(carga(t))}</div><b>${esc(t.id)}</b><span>Vale uma entrada</span></div></article>`;
+function vIngresso(){
+  const p=pedido(E.ped),ts=E.ing.filter(i=>p&&i.ped===p.id&&i.st!=='canceled');
+  if(!p||p.st!=='paid'||!ts.length){$('#ingresso').innerHTML='<h2>Ainda sem ingresso</h2><p style="margin:12px 0 20px">Ele aparece aqui depois do pagamento.</p><a class="btn" href="#ingressos">Escolher ingressos</a>';return}
+  $('#ingresso').innerHTML=`<h2>${ts.length>1?'Seus ingressos estão prontos':'Seu ingresso está pronto'}</h2><p style="margin-top:10px">Enviamos também para ${esc(p.email)}.</p>${ts.map(bilhete).join('')}<div class="lin"><button id="ver-mail">Ver o e-mail</button><a class="btn leve" href="#portaria">Testar na portaria</a></div>`;
+  $('#ver-mail').onclick=()=>abre(`<h3>E-mail que o comprador recebe</h3><div class="mail"><header><b>${ts.length>1?'Seus ingressos':'Seu ingresso'} para a Noite da Jangada</b><br><span class="soft">Para: ${esc(p.email)}</span></header><div class="cp">Noite da Jangada</div><div class="tx"><p>Oi, ${esc(p.nome.split(' ')[0])}. O pagamento de ${reais(p.total)} foi confirmado. Mostre o QR Code na entrada e leve um documento com foto.</p>${ts.map(t=>`<div><b>${esc(t.nome)}</b>, ${esc(tipo(t.tipo).nome)}<div class="qr">${qr(carga(t))}</div></div>`).join('')}<p class="soft">Sábado, 17 de abril de 2027, às 17h, na Arena da Praia, Fortaleza.</p></div></div><div class="lin"><button data-fecha>Fechar</button></div>`)}
+
+/* ---------- Painel ---------- */
+const ABAS={resumo:'Resumo',pessoas:'Participantes',lotes:'Ingressos e lotes',registro:'Registro'};
+function vPainel(){
+  $('#abas').innerHTML=Object.entries(ABAS).map(([k,l])=>`<button role="tab" data-a="${k}" aria-selected="${k===aba}">${l}</button>`).join('');
+  ({resumo:pResumo,pessoas:pPessoas,lotes:pLotes,registro:pRegistro})[aba]()}
+$('#abas').onclick=e=>{const a=e.target.dataset.a;if(a){aba=a;vPainel()}};
+function pResumo(){
+  const at=E.ing.filter(i=>i.st!=='canceled'),pend=E.pedidos.filter(p=>p.st==='pending');
+  const dias=Array.from({length:14},(_,i)=>{const d=new Date();d.setDate(d.getDate()-13+i);return {d,n:at.filter(t=>new Date(t.t).toDateString()===d.toDateString()).length}}),mx=Math.max(...dias.map(d=>d.n),1);
+  $('#painel').innerHTML=`<div class="kpi"><div><b>${at.length}</b>ingressos emitidos</div><div><b>${reais(at.reduce((s,t)=>s+t.preco,0))}</b>em vendas</div><div><b>${at.filter(t=>t.st==='used').length}</b>já entraram</div><div><b>${pend.length}</b>${pend.length===1?'Pix aguardando':'Pix aguardando'}</div></div>
+  <div class="dois"><div><h3>Ingressos por dia, últimos 14 dias</h3><div class="dias">${dias.map((x,i)=>`<div class="${i===13?'u':''}">${x.n||''}<i style="height:${x.n/mx*130}px"></i><span>${x.d.getDate()}/${x.d.getMonth()+1}</span></div>`).join('')}</div></div>
+  <div><h3>Ocupação por ingresso</h3>${E.tipos.map(t=>{const v=t.total-livres(t);return `<div class="bar"><span><b>${esc(t.nome)}</b><span>${v} de ${t.total}</span></span><i><i style="width:${Math.min(100,v/t.total*100)}%"></i></i></div>`}).join('')}</div></div>
+  <h3 style="margin-top:34px">Últimas compras</h3><table class="stack"><thead><tr><th>Comprador</th><th>Quando</th><th>Valor</th><th>Situação</th></tr></thead><tbody>${[...E.pedidos].sort((a,b)=>b.t-a.t).slice(0,6).map(p=>`<tr><td><b>${esc(p.nome)}</b><small>${esc(p.email)}</small></td><td data-l="Quando">${diaMes(p.t)}, ${hora(p.t)}</td><td data-l="Valor">${reais(p.total)}</td><td data-l="Situação">${{paid:'Pago',pending:'Aguardando Pix',expired:'Pix venceu'}[p.st]}</td></tr>`).join('')}</tbody></table>`}
+function pPessoas(){
+  $('#painel').innerHTML=`<div class="filtro"><input type="search" id="f-q" placeholder="Buscar por nome, e-mail ou código" aria-label="Buscar" value="${esc(filtro.q)}"><select id="f-st" aria-label="Situação"><option value="">Todas as situações</option>${Object.entries(STATUS).map(([k,l])=>`<option value="${k}" ${filtro.st===k?'selected':''}>${l}</option>`).join('')}</select><button class="leve" id="copiar">Copiar lista</button></div><p class="soft" id="f-n" style="margin-top:14px"></p><table class="stack"><thead><tr><th>Participante</th><th>Ingresso</th><th>Código</th><th>Situação</th><th>Ações</th></tr></thead><tbody id="linhas"></tbody></table>`;
+  const acha=()=>{const q=filtro.q.toLowerCase();return E.ing.filter(t=>(!filtro.st||t.st===filtro.st)&&(!q||[t.nome,t.id,pedido(t.ped)?.email||''].join(' ').toLowerCase().includes(q))).sort((a,b)=>b.t-a.t)};
+  const lin=()=>{const a=acha();$('#f-n').textContent=plural(a.length,'ingresso','ingressos')+(a.length>25?', mostrando os 25 mais recentes':'');$('#linhas').innerHTML=a.slice(0,25).map(t=>`<tr><td><b>${esc(t.nome)}</b><small>${esc(pedido(t.ped)?.email||t.email||'')}</small></td><td data-l="Ingresso">${t.preco?esc(tipo(t.tipo).nome):'Cortesia'}</td><td data-l="Código">${esc(t.id)}</td><td data-l="Situação"><span class="st ${t.st}">${STATUS[t.st]}${t.em?', '+hora(t.em):''}</span></td><td>${t.st==='valid'?`<div class="lin"><button class="leve" data-r="${t.id}">Reenviar</button><button class="leve" data-c="${t.id}">Cancelar</button></div>`:''}</td></tr>`).join('')||'<tr><td colspan="5">Ninguém com essa busca. Confira o nome ou limpe o filtro.</td></tr>'};
+  $('#f-q').oninput=e=>{filtro.q=e.target.value;lin()};$('#f-st').onchange=e=>{filtro.st=e.target.value;lin()};
+  $('#copiar').onclick=()=>navigator.clipboard?.writeText(['Nome\tIngresso\tCódigo\tSituação',...acha().map(t=>[t.nome,t.preco?tipo(t.tipo).nome:'Cortesia',t.id,STATUS[t.st]].join('\t'))].join('\n')).then(()=>avisa('Lista copiada. Cole em uma planilha.'),()=>avisa('O navegador não deixou copiar'));
+  $('#linhas').onclick=e=>{const {r,c}=e.target.dataset;if(r){const t=E.ing.find(i=>i.id===r);anota('Admin',`Reenviou o ingresso ${r}`);salva();avisa(`Ingresso de ${t.nome} reenviado`)}
+    if(c){const t=E.ing.find(i=>i.id===c);abre(`<h3>Cancelar o ingresso de ${esc(t.nome)}?</h3><p style="margin-top:10px">O QR Code deixa de valer e a vaga volta para a venda. No site pronto, a devolução de ${reais(t.preco)} é feita pela conta que recebeu o Pix.</p><div class="lin"><button id="sim">Cancelar ingresso</button><button class="leve" data-fecha>Manter</button></div>`);$('#sim').onclick=()=>{t.st='canceled';anota('Admin',`Cancelou o ingresso ${t.id}`);salva();dlg.close();lin();avisa('Ingresso cancelado')}}};lin()}
+function pLotes(){
+  $('#painel').innerHTML=`<p>O que você muda aqui aparece na hora na página do evento.</p><table class="stack ed"><thead><tr><th>Ingresso</th><th>Preço (R$)</th><th>Quantidade</th><th>Vendidos e reservados</th><th>Venda</th></tr></thead><tbody>${E.tipos.map(t=>`<tr><td><b>${esc(t.nome)}</b><small>${esc(t.desc)}</small></td><td data-l="Preço"><input id="pr-${t.id}" inputmode="decimal" aria-label="Preço: ${esc(t.nome)}" value="${(t.preco/100).toFixed(2).replace('.',',')}"></td><td data-l="Quantidade"><input id="to-${t.id}" inputmode="numeric" aria-label="Quantidade: ${esc(t.nome)}" value="${t.total}"></td><td data-l="Vendidos">${t.total-livres(t)}</td><td data-l="Venda"><button class="leve" data-on="${t.id}">${t.on?'Pausar':'Abrir'}</button></td></tr>`).join('')}</tbody></table>`;
+  $('#painel').onchange=e=>{const m=/^(pr|to)-(.+)$/.exec(e.target.id);if(!m)return;const t=tipo(m[2]),v=m[1]==='pr'?Math.round(parseFloat(e.target.value.replace(/\./g,'').replace(',','.'))*100):parseInt(e.target.value,10),min=m[1]==='pr'?100:t.total-livres(t);if(!(v>=min)){avisa(m[1]==='pr'?'O preço mínimo é R$ 1,00':`Já há ${min} vendidos ou reservados`)}else{t[m[1]==='pr'?'preco':'total']=v;anota('Admin',`Mudou ${m[1]==='pr'?'o preço':'a quantidade'} de ${t.nome} para ${m[1]==='pr'?reais(v):v}`);salva();avisa('Alteração salva')}pLotes()};
+  $$('[data-on]').forEach(b=>b.onclick=()=>{const t=tipo(b.dataset.on);t.on=!t.on;if(!t.on)E.qtd[t.id]=0;anota('Admin',`${t.on?'Abriu':'Pausou'} a venda de ${t.nome}`);salva();pLotes()})}
+function pRegistro(){$('#painel').innerHTML=`<p>Cada ação fica guardada, com data e autor. Ninguém apaga este registro pelo painel.</p><table class="stack"><thead><tr><th>Quando</th><th>Quem</th><th>O que fez</th></tr></thead><tbody>${E.log.slice(0,40).map(l=>`<tr><td data-l="Quando">${diaMes(l.t)}, ${hora(l.t)}</td><td data-l="Quem">${esc(l.q)}</td><td>${esc(l.o)}</td></tr>`).join('')}</tbody></table>`}
+$('#b-cort').onclick=()=>{abre(`<h3>Emitir cortesia</h3><form id="f-cort" novalidate><label>Nome do convidado<input id="k-nome"></label><label>E-mail<input id="k-mail" type="email"></label><label>Ingresso<select id="k-tipo">${E.tipos.map(t=>`<option value="${t.id}">${esc(t.nome)}</option>`).join('')}</select></label><span class="erro" id="k-e"></span><div class="lin" style="margin:0"><button>Emitir cortesia</button><button type="button" class="leve" data-fecha>Voltar</button></div></form>`);
+  $('#f-cort').onsubmit=e=>{e.preventDefault();const n=$('#k-nome').value.trim(),m=$('#k-mail').value.trim(),t=tipo($('#k-tipo').value);if(!n||!/^\S+@\S+\.\S+$/.test(m)){$('#k-e').textContent='Preencha o nome e um e-mail completo';return}if(livres(t)<1){$('#k-e').textContent='Esse ingresso está esgotado';return}const id=(Date.now()%1679616+1679616).toString(36).toUpperCase().slice(-4)+'C'+Math.floor(Math.random()*10);E.ing.push({id,ped:'',email:m,nome:n,tipo:t.id,preco:0,st:'valid',t:Date.now()});anota('Admin',`Emitiu cortesia para ${n}`);salva();dlg.close();vPainel();avisa('Cortesia emitida')}};
+
+/* ---------- Portaria ---------- */
+function valida(txt){
+  const m=/^NJ1\.([A-Z0-9]+)\.([A-Z0-9]+)$/.exec(txt||''),t=m&&assina(m[1])===m[2]&&E.ing.find(i=>i.id===m[1]);
+  if(!t){visor={c:'no',t:'Ingresso inválido',p:'Este QR Code não foi emitido por este evento.'};anota('Portaria','Recusou um QR Code inválido')}
+  else if(t.st==='canceled'){visor={c:'no',t:'Ingresso cancelado',p:`${t.nome}. Oriente a pessoa a falar com a organização.`};anota('Portaria',`Recusou o ingresso cancelado ${t.id}`)}
+  else if(t.st==='used'){visor={c:'av',t:'Já foi usado',p:`${t.nome} entrou às ${hora(t.em)}.`};anota('Portaria',`Recusou o ingresso repetido ${t.id}`)}
+  else{t.st='used';t.em=Date.now();visor={c:'ok',t:'Entrada liberada',p:`${t.nome}, ${t.preco?tipo(t.tipo).nome:'Cortesia'}`,doc:t.tipo==='meia'&&t.preco>0};anota('Portaria',`Liberou ${t.nome}, ingresso ${t.id}`)}
+  salva();vPortaria();$('#visor').scrollIntoView({block:'center'})}
+function vPortaria(){
+  const at=E.ing.filter(i=>i.st!=='canceled'),us=at.filter(i=>i.st==='used');$('#cont').textContent=`${us.length} de ${at.length}`;
+  $('#visor').innerHTML=visor?`<div class="mira ${visor.c}" role="alert"><div><strong>${visor.t}</strong><p>${esc(visor.p)}</p>${visor.doc?'<p class="doc">Confira o documento da meia-entrada</p>':''}</div></div>`:'<div class="mira"><div class="quad">Aponte para o QR Code</div></div>';
+  const meu=E.ing.findLast(i=>i.ped===E.ped&&E.ped&&i.st==='valid'),val=meu||E.ing.find(i=>i.st==='valid'),me=E.ing.find(i=>i.st==='valid'&&i.tipo==='meia'&&i.preco&&i!==val),u=us[0],c=E.ing.find(i=>i.st==='canceled');
+  $('#ex').innerHTML=[[val,meu?'O ingresso que você comprou':'Ingresso válido'],[me,'Meia-entrada'],[u,'Ingresso que já entrou'],[c,'Ingresso cancelado']].filter(x=>x[0]).map(([t,l])=>`<button data-v="${esc(carga(t))}"><span>${l}</span><small>${esc(t.nome)}</small></button>`).join('')+'<button data-v="NJ1.FALSO1.XXXX"><span>QR Code falsificado</span><small>Código inventado</small></button>';acha()}
+function acha(){const q=$('#busca-port').value.trim().toLowerCase();$('#ach').innerHTML=q.length<2?'':E.ing.filter(t=>(t.nome+' '+t.id).toLowerCase().includes(q)).slice(0,5).map(t=>`<div><span><b>${esc(t.nome)}</b><br>${esc(t.id)}, ${STATUS[t.st].toLowerCase()}</span><button class="sol" data-v="${esc(carga(t))}">Validar</button></div>`).join('')||'<p style="margin-top:12px">Ninguém com esse nome ou código.</p>'}
+$('#busca-port').oninput=acha;$('#v-portaria').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b)valida(b.dataset.v)});
+$('#limpar').onclick=()=>{visor=null;vPortaria()};
+$('#foto').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const b=await createImageBitmap(f);let r;for(const m of [1200,700,1800]){const k=Math.min(1,m/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=b.width*k;c.height=b.height*k;const x=c.getContext('2d');x.drawImage(b,0,0,c.width,c.height);r=window.jsQR?.(x.getImageData(0,0,c.width,c.height).data,c.width,c.height);if(r)break}if(r)valida(r.data);else avisa('Não achei um QR Code na foto. Chegue mais perto e tente de novo.')}catch{avisa('Não consegui abrir essa imagem. Use JPG ou PNG.')}};
+
+/* ---------- Navegação ---------- */
+const VISTAS={evento:vLotes,compra:vCompra,pix:vPix,ingresso:vIngresso,painel:vPainel,portaria:vPortaria};
+function rota(){const h=location.hash.slice(1),v=VISTAS[h]?h:'evento';clearInterval(relogio);E.pedidos.forEach(p=>{if(p.st==='pending'&&Date.now()-p.t>RESERVA)p.st='expired'});
+  $$('.view').forEach(s=>s.hidden=s.id!=='v-'+v);$$('#demo a').forEach(a=>{const g=a.hash.slice(1);(g===v||g==='evento'&&['compra','pix','ingresso'].includes(v))?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  VISTAS[v]();if(h==='ingressos')$('#ingressos').scrollIntoView();else scrollTo(0,0)}
+addEventListener('hashchange',rota);
+$('#zerar').onclick=()=>{E=semente();visor=null;filtro={q:'',st:''};aba='resumo';salva();if(location.hash==='#evento'||!location.hash)rota();else location.hash='evento';avisa('Prévia recomeçada')};
+rota();
+}
+</script></body></html>
